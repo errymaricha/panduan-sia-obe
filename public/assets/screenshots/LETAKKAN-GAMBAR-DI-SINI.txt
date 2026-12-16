@@ -1,0 +1,5 @@
+Simpan file gambar Anda ke folder berikut:
+1. public/assets/logo-janabadra.png
+2. public/assets/screenshots/01-portal-login.png
+3. public/assets/screenshots/02-microsoft-signin.png
+4. public/assets/screenshots/04-obe-home.png
